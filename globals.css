@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+:root {
+  --background: #020617;
+  --surface: #0f172a;
+
+  --foreground: #cbd5e1;
+  --heading: #f8fafc;
+
+  --accent: #dc2626;
+  --accent-glow: rgba(220, 38, 38, 0.15);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: radial-gradient(circle at top center,
+      var(--surface) 0%,
+      var(--background) 100%);
+  background-attachment: fixed;
+  color: var(--foreground);
+  font-family: 'Open Sans', sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--heading);
+}
+
+::selection {
+  background-color: var(--accent);
+  color: #ffffff;
+}
